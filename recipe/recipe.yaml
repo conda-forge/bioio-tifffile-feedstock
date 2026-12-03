@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-tifffile
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_tifffile-${{ version }}.tar.gz
-  sha256: 973b81000782e66e6f36b12daeee40a430bf2e2c733bfc035acab39c81eeb264
+  sha256: d259f455a242a4ad674c574855f48ba3fab662ae9110def3e6e4d1610a9578ec
 
 build:
   number: 0
